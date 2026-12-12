@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лазурь: три варианта дизайна</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="assets/fonts/fonts-inter.css">
+<style>
+:root{--bg:#f6f0e8;--card:#fffbf5;--ink:#2b1d14;--ink-2:rgba(43,29,20,.74);--line:rgba(43,29,20,.12);--accent:#8f5a33}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Inter",system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5}
+a{color:inherit}
+.wrap{width:min(1360px,100vw - 48px);margin:0 auto}
+header{padding:56px 0 24px}
+header small{font:500 14px "Inter Tight","Inter",sans-serif;color:var(--accent)}
+h1{font-weight:500;font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.03em;margin-top:10px;text-wrap:balance}
+header p{color:var(--ink-2);margin-top:12px;max-width:62ch;font-size:17px}
+.v{padding:40px 0 56px;border-top:1px solid var(--line)}
+.v-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:22px}
+.v-num{font:300 15px "Inter Tight","Inter",sans-serif;color:var(--ink-2)}
+.v h2{font-weight:500;font-size:clamp(28px,3vw,40px);letter-spacing:-.025em;line-height:1.1;margin-top:4px}
+.v-head p{color:var(--ink-2);max-width:56ch;margin-top:8px}
+.sw{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.sw span{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--ink-2)}
+.sw i{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(43,29,20,.18)}
+.open{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:14px;background:var(--ink);color:var(--bg);font-weight:500;text-decoration:none;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.open:hover{transform:translateY(-2px)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:20px;align-items:start}
+.frame{position:relative;overflow:hidden;border-radius:18px;background:#e9dccb;box-shadow:0 30px 60px -40px rgba(43,29,20,.55),0 0 0 1px var(--line)}
+.frame iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;transform:scale(var(--k,.5))}
+.desk{aspect-ratio:1440/900}
+.desk iframe{width:1440px;height:900px}
+.phone{aspect-ratio:390/844;border-radius:28px}
+.phone iframe{width:390px;height:844px}
+.cap{font-size:13px;color:var(--ink-2);margin-top:8px}
+footer{padding:32px 0 56px;color:var(--ink-2);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:860px){
+  .stage{grid-template-columns:minmax(0,1fr)}
+  .desk-box{display:none}
+  .phone{max-width:300px;margin:0 auto}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <small>Стоматология «Лазурь»</small>
+  <h1>Три варианта дизайна в гамме капучино</h1>
+  <p>Один и тот же сайт в трёх светлых кофейно-молочных палитрах. Окна ниже живые: их можно листать. Выберите вариант, и я сделаю его основным.</p>
+</header>
+
+<section class="v wrap">
+  <div class="v-head">
+    <div>
+      <div class="v-num">Вариант 1</div>
+      <h2>Молоко</h2>
+      <p>Самый светлый. Молочный фон, текст цвета эспрессо, карамельные акценты. Первый экран: светлый кабинет клиники.</p>
+      <div class="sw"><span><i style="background:#f7f1e9"></i>молоко</span><span><i style="background:#fffbf5"></i>пенка</span><span><i style="background:#b07a4f"></i>карамель</span><span><i style="background:#8f5a33"></i>корица</span><span><i style="background:#2b1d14"></i>эспрессо</span></div>
+    </div>
+    <a class="open" href="index.html?t=milk" target="_blank">Открыть целиком</a>
+  </div>
+  <div class="stage">
+    <div class="desk-box"><div class="frame desk"><iframe src="index.html?t=milk" title="Вариант «Молоко», компьютер" tabindex="-1"></iframe></div><p class="cap">Компьютер</p></div>
+    <div><div class="frame phone"><iframe src="index.html?t=milk" title="Вариант «Молоко», телефон" tabindex="-1"></iframe></div><p class="cap">Телефон</p></div>
+  </div>
+</section>
+
+<section class="v wrap">
+  <div class="v-head">
+    <div>
+      <div class="v-num">Вариант 2</div>
+      <h2>Капучино</h2>
+      <p>Теплее и мягче. Фон латте, карточки цвета пенки, кофейные кнопки, заголовки с засечками. Первый экран: врач и улыбающийся пациент.</p>
+      <div class="sw"><span><i style="background:#e9dccb"></i>латте</span><span><i style="background:#f6ede2"></i>пенка</span><span><i style="background:#8c5c3c"></i>кофе</span><span><i style="background:#5b3a26"></i>капучино</span><span><i style="background:#342218"></i>обжарка</span></div>
+    </div>
+    <a class="open" href="index.html?t=cappuccino" target="_blank">Открыть целиком</a>
+  </div>
+  <div class="stage">
+    <div class="desk-box"><div class="frame desk"><iframe src="index.html?t=cappuccino" loading="lazy" title="Вариант «Капучино», компьютер" tabindex="-1"></iframe></div><p class="cap">Компьютер</p></div>
+    <div><div class="frame phone"><iframe src="index.html?t=cappuccino" loading="lazy" title="Вариант «Капучино», телефон" tabindex="-1"></iframe></div><p class="cap">Телефон</p></div>
+  </div>
+</section>
+
+<section class="v wrap">
+  <div class="v-head">
+    <div>
+      <div class="v-num">Вариант 3</div>
+      <h2>Мокко</h2>
+      <p>Ближе всего к промту. Первый экран кофейный, заголовок меняет цвет на светлых местах видео. Ниже молочные разделы с акцентами корицы.</p>
+      <div class="sw"><span><i style="background:#3a261b"></i>мокко</span><span><i style="background:#f5eee5"></i>молоко</span><span><i style="background:#b56a3a"></i>корица</span><span><i style="background:#e7b48a"></i>карамель</span><span><i style="background:#2e1e15"></i>эспрессо</span></div>
+    </div>
+    <a class="open" href="index.html?t=mocha" target="_blank">Открыть целиком</a>
+  </div>
+  <div class="stage">
+    <div class="desk-box"><div class="frame desk"><iframe src="index.html?t=mocha" loading="lazy" title="Вариант «Мокко», компьютер" tabindex="-1"></iframe></div><p class="cap">Компьютер</p></div>
+    <div><div class="frame phone"><iframe src="index.html?t=mocha" loading="lazy" title="Вариант «Мокко», телефон" tabindex="-1"></iframe></div><p class="cap">Телефон</p></div>
+  </div>
+</section>
+
+<footer class="wrap">Тёмный вариант по промту тоже сохранён: <a href="index.html" target="_blank">index.html без параметров</a>.</footer>
+
+<script>
+const fit = f => { const i = f.querySelector("iframe"); f.style.setProperty("--k", f.clientWidth / parseFloat(getComputedStyle(i).width)); };
+const ro = new ResizeObserver(es => es.forEach(e => fit(e.target)));
+document.querySelectorAll(".frame").forEach(f => { fit(f); ro.observe(f); });
+</script>
+</body>
+</html>
